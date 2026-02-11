@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this to your final production domain after deployment
+Sitemap: https://clipboard-manager-native.com/sitemap.xml
